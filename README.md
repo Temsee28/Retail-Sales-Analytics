@@ -184,23 +184,23 @@ Retail-Sales-Analysis-Dashboard/
 
 ### 1. Sales Overview
 
-![Sales Overview](Screenshots/Dashboard_1_Sales_Overview.png)
+![Sales Overview](https://github.com/Temsee28/Retail-Sales-Analytics/blob/main/Dashboard1.png)
 
 ### 2. Regional Sales Analysis
 
-![Regional Sales Analysis](Screenshots/Dashboard_2_Regional_Analysis.png)
+![Regional Sales Analysis](https://github.com/Temsee28/Retail-Sales-Analytics/blob/main/Dashboard2.png)
 
 ### 3. Sales & Profit Analysis
 
-![Sales & Profit Analysis](Screenshots/Dashboard_3_Sales_Profit_Analysis.png)
+![Sales & Profit Analysis](https://github.com/Temsee28/Retail-Sales-Analytics/blob/main/Dashboard3.png)
 
 ### 4. Customer & Category Analysis
 
-![Customer & Category Analysis](Screenshots/Dashboard_4_Customer_Category_Analysis.png)
+![Customer & Category Analysis](https://github.com/Temsee28/Retail-Sales-Analytics/blob/main/Dashboard4.png)
 
 ### 5. Product Performance
 
-![Product Performance](Screenshots/Dashboard_5_Product_Performance.png)
+![Product Performance](https://github.com/Temsee28/Retail-Sales-Analytics/blob/main/Dashboard5.png)
 
 ## 11. Conclusion
 
